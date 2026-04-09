@@ -1,0 +1,96 @@
+=== Category Ranges ===
+  Background profile                        point=  90.0  range=[50, 150]
+  Technical blueprint (cond.)               point=   7.0  range=[2, 20]
+  Ideological match                         point=  20.0  range=[5, 50]
+  Linguistic evidence (cond., disc.)        point=  13.0  range=[3, 60]
+  Rhetorical patterns (cond.)               point=   4.0  range=[1.5, 10]
+  Timeline inversion                        point=  30.0  range=[10, 100]
+  b-money contradiction (cond.)             point=   6.0  range=[2, 20]
+  Behavioral signals                        point=   4.0  range=[1.5, 10]
+  Blueprint too obvious (counter)           point=   0.5  range=[0.2, 0.8]
+  Repeated denials (counter)                point=   0.7  range=[0.3, 0.9]
+
+=== Combined LR Distribution ===
+  Median:         7.23e+07
+  Geometric mean: 7.24e+07
+  Log10 median:   7.86
+  Log10 std:      0.81
+
+  Percentiles:
+     1st:     1.01e+06  (log10 = 6.01)
+     5th:     3.36e+06  (log10 = 6.53)
+    10th:     6.51e+06  (log10 = 6.81)
+    25th:     2.01e+07  (log10 = 7.30)
+    50th:     7.23e+07  (log10 = 7.86)
+    75th:     2.60e+08  (log10 = 8.42)
+    90th:     8.09e+08  (log10 = 8.91)
+    95th:     1.57e+09  (log10 = 9.19)
+    99th:     5.18e+09  (log10 = 9.71)
+
+=== Uniform (1/620) — One of ~620 candidates ===
+  Median posterior:  99.9991%
+  Mean posterior:    99.9955%
+
+  Posterior percentiles:
+     1st: 99.9389%
+     5th: 99.9816%
+    10th: 99.9905%
+    25th: 99.9969%
+    50th: 99.9991%
+    75th: 99.9998%
+    90th: 99.9999%
+    95th: 100.0000%
+    99th: 100.0000%
+
+  Exceedance probabilities:
+    P(posterior > 99%): 100.00%
+    P(posterior > 95%): 100.00%
+    P(posterior > 90%): 100.00%
+    P(posterior > 50%): 100.00%
+
+=== Short-list (1/12) — Already on a short list ===
+  Median posterior:  100.0000%
+  Mean posterior:    99.9999%
+
+  Posterior percentiles:
+     1st: 99.9989%
+     5th: 99.9997%
+    10th: 99.9998%
+    25th: 99.9999%
+    50th: 100.0000%
+    75th: 100.0000%
+    90th: 100.0000%
+    95th: 100.0000%
+    99th: 100.0000%
+
+  Exceedance probabilities:
+    P(posterior > 99%): 100.00%
+    P(posterior > 95%): 100.00%
+    P(posterior > 90%): 100.00%
+    P(posterior > 50%): 100.00%
+
+=== Broad CS (1/10000) — Starting very skeptical ===
+  Median posterior:  99.9862%
+  Mean posterior:    99.9274%
+
+  Posterior percentiles:
+     1st: 99.0214%
+     5th: 99.7036%
+    10th: 99.8466%
+    25th: 99.9503%
+    50th: 99.9862%
+    75th: 99.9962%
+    90th: 99.9988%
+    95th: 99.9994%
+    99th: 99.9998%
+
+  Exceedance probabilities:
+    P(posterior > 99%): 99.03%
+    P(posterior > 95%): 99.96%
+    P(posterior > 90%): 100.00%
+    P(posterior > 50%): 100.00%
+
+=== Bottom Line ===
+  Even with the most skeptical prior (1e-04),
+  100.0% of simulations produce a posterior above 95%.
+  The evidence is robust across a wide range of assumptions.
